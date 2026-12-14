@@ -1,0 +1,52 @@
+{
+ "version": "1.0",
+ "date": "2026-12-14",
+ "name": "StudioChats32-1.0.zip",
+ "size": 215590845,
+ "salt": "lleNMBHFicdKauArawucOw==",
+ "iterations": 200000,
+ "check": {
+  "iv": "Fn77GfNnADlMzce7",
+  "data": "jBcCFiqNP3oPux7SJ7BFHQe6yeOkXG3fNydt34mKFg=="
+ },
+ "chunks": [
+  {
+   "file": "1.0/000.bin",
+   "iv": "pvEQnHPwK3MByvPj",
+   "size": 33554432
+  },
+  {
+   "file": "1.0/001.bin",
+   "iv": "oym0djS6Dob413mm",
+   "size": 33554432
+  },
+  {
+   "file": "1.0/002.bin",
+   "iv": "IP5iFPPmC/oNb/NU",
+   "size": 33554432
+  },
+  {
+   "file": "1.0/003.bin",
+   "iv": "9/N2HcahLrrwLKaf",
+   "size": 33554432
+  },
+  {
+   "file": "1.0/004.bin",
+   "iv": "y6jaJGfKfvtpSUKv",
+   "size": 33554432
+  },
+  {
+   "file": "1.0/005.bin",
+   "iv": "b0j56wAQyuRMkpea",
+   "size": 33554432
+  },
+  {
+   "file": "1.0/006.bin",
+   "iv": "gx3Le+Rgdg7/CAys",
+   "size": 14264253
+  }
+ ],
+ "changes": [
+  "Première version"
+ ]
+}
