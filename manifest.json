@@ -1,0 +1,52 @@
+{
+ "version": "1.1",
+ "date": "2026-12-20",
+ "name": "StudioChats32-1.1.zip",
+ "size": 227228160,
+ "salt": "6lgBJAtUddXQT9UH9VLtwA==",
+ "iterations": 200000,
+ "check": {
+  "iv": "bHszfYp3g7X29Sn+",
+  "data": "X+siZ4XZIpwcN6odJQ8bZ9zsYSvkSwfmfi8URZtRtA=="
+ },
+ "chunks": [
+  {
+   "file": "1.1/000.bin",
+   "iv": "ZZWQsuh2WVBO7DmL",
+   "size": 33554432
+  },
+  {
+   "file": "1.1/001.bin",
+   "iv": "FcnzxwfnB45INsHm",
+   "size": 33554432
+  },
+  {
+   "file": "1.1/002.bin",
+   "iv": "S+39sqoBkTa/TybC",
+   "size": 33554432
+  },
+  {
+   "file": "1.1/003.bin",
+   "iv": "sI/7Klx8jZlGGRdv",
+   "size": 33554432
+  },
+  {
+   "file": "1.1/004.bin",
+   "iv": "HtCUkYvO5Zd4c6fg",
+   "size": 33554432
+  },
+  {
+   "file": "1.1/005.bin",
+   "iv": "1END0e2BpUKPeice",
+   "size": 33554432
+  },
+  {
+   "file": "1.1/006.bin",
+   "iv": "yW3aBZ+BsAhF0gZ8",
+   "size": 25901568
+  }
+ ],
+ "changes": [
+  "104 nouveaux éléments : Chat Vert, Flocon, Gaston la Clameur, Gros Gris, La Meute, Oisillon, Roucoul le Pigeon Voyageur, Gilet de technicien fluo, Joue gonflée, Moustaches blanchissantes et blouse, Affiche au haut déchiqueté, Affiche « Qui connaît le nom de ce chat ? »…"
+ ]
+}
